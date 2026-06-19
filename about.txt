@@ -1,0 +1,23 @@
+ABOUT ME
+
+-------
+Name:cresence Billy
+location:malindi kenya
+current focus:learning Git and version control
+
+
+
+background:
+AM perssionate abot learning new things and improvoing my skills everyday
+I enjoying studing language and exploring technology.
+Iam curious hardworking and always ready to take on new challanges
+
+
+
+
+
+Goals:
+-master Git branching
+-contribute to open source
+-build a portfolio of projects
+

@@ -1,0 +1,25 @@
+PROJECT
+
+=======
+
+1.Project:Git learnig repository
+
+Status:In progress
+
+Description:Tracking my  journey learning Git
+
+
+
+2.Project:Ecommerce website
+
+Status:planning
+
+Description:An online store where custommers can browse products, add cart and make purchase
+
+
+
+3.Project:online planning platform
+
+Status:planning
+
+Description:A website where students can access courses,watch lessons,and take quizes 

@@ -1,0 +1,28 @@
+
+TECHNICAL SKILL
+
+================
+
+version contro:
+
+-Git(basic,branching,merging)
+_
+-Github(pull request,forks)
+
+
+
+
+programming language:
+
+-javascript
+-python
+-java
+
+
+
+Tools:
+
+-commandline\terminal
+-Github Desktop
+-sourceTree
+-Visualstudio code
