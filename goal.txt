@@ -1,0 +1,17 @@
+LEARNING GOALS
+
+==============
+
+Short-term(next 3 months)
+
+-[learn Git and github fundamental]
+-[complete a begginer programming course]
+-[build a simple personal project]
+
+
+
+Long-term (Next 12 months):
+
+-(becoming pro in a programming language)
+-(improve communication)
+-(develop a full stack application)
